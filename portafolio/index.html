@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='8' y='12' width='32' height='20' rx='3' fill='%230072ce'/%3E%3Crect x='14' y='34' width='20' height='3' rx='1' fill='%23a259f7'/%3E%3Crect x='20' y='38' width='8' height='2' rx='1' fill='%23333'/%3E%3Crect x='18' y='16' width='12' height='8' rx='1' fill='%23fff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="style.css">
+    <title> Ingeniería en Sistemas de la Información</title>
+</head>
+<body>
+     <header>
+        <nav id="main-nav">
+            <ul class="indice">
+                <li><a href="#ingeniero">¿Qué es un Ingeniero en Sistemas de la Información?</a></li>
+                <li><a href="#beneficios">Beneficios de la carrera</a></li>
+                <li><a href="#salidas">Salidas laborales</a></li>
+                <li><a href="#conclusion">Conclusión</a></li>
+            </ul>
+        </nav>
+        <h1>Ingeniería en Sistemas de la Información</h1>
+        <button id="modo-btn">Modo nocturno</button>
+    </header>
+    <main>
+        <section id="ingeniero" class="seccion">
+            <img class="hero-img" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=800&q=80" alt="Ingeniería Hero" />
+            <svg class="icono" viewBox="0 0 48 48"><path d="M24 4a20 20 0 1 0 20 20A20 20 0 0 0 24 4Zm0 36a16 16 0 1 1 16-16 16 16 0 0 1-16 16Zm-2-26h4v10h-4Zm0 12h4v4h-4Z"/></svg>
+            <h2>¿Qué es un Ingeniero en Sistemas de la Información?</h2>
+            <p>Un Ingeniero en Sistemas de la Información es un profesional que diseña, desarrolla y gestiona sistemas informáticos, integrando tecnología y procesos para resolver problemas y optimizar organizaciones. Su formación abarca programación, bases de datos, redes, gestión de proyectos y seguridad informática.</p>
+        </section>
+        <section id="beneficios" class="seccion">
+            <img class="hero-img" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=800&q=80" alt="Beneficios Hero" />
+            <svg class="icono" viewBox="0 0 48 48"><path d="M24 4a20 20 0 1 0 20 20A20 20 0 0 0 24 4Zm0 36a16 16 0 1 1 16-16 16 16 0 0 1-16 16Zm-2-26h4v10h-4Zm0 12h4v4h-4Z"/></svg>
+            <h2>Beneficios de la carrera</h2>
+            <p>La carrera brinda herramientas para el desarrollo profesional y personal, fomenta el pensamiento crítico, la capacidad de resolver problemas y la posibilidad de acceder a mejores oportunidades laborales. En la UTN se promueve la formación práctica y la vinculación con el sector productivo.</p>
+        </section>
+        <section id="salidas" class="seccion">
+            <img class="hero-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Salidas Hero" />
+            <svg class="icono" viewBox="0 0 48 48"><path d="M24 4a20 20 0 1 0 20 20A20 20 0 0 0 24 4Zm0 36a16 16 0 1 1 16-16 16 16 0 0 1-16 16Zm-2-26h4v10h-4Zm0 12h4v4h-4Z"/></svg>
+            <h2>Salidas laborales</h2>
+            <p>Podés trabajar en desarrollo de software, administración de sistemas, consultoría tecnológica, gestión de proyectos, análisis de datos, ciberseguridad, soporte técnico y más. El título intermedio permite insertarse tempranamente en el mercado laboral en roles como programador, analista o soporte IT.</p>
+        </section>
+        <section id="conclusion" class="seccion">
+            <img class="hero-img" src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=800&q=80" alt="Conclusión Hero" />
+            <svg class="icono" viewBox="0 0 48 48"><path d="M24 6l-18 8v4c0 8.84 7.16 16 16 16s16-7.16 16-16v-4zm0 2.18l14 6.22v2.6c0 7.72-6.28 14-14 14s-14-6.28-14-14v-2.6zm-6 18.82h12v2H18zm0 4h12v2H18z"/></svg>
+            <h2>Conclusión</h2>
+            <p>Quiero estudiar Ingeniería en Sistemas de la Información porque considero que esta carrera me permitirá acceder a nuevas oportunidades laborales en un campo en constante crecimiento y con gran proyección. Estoy convencido de que me brindará herramientas técnicas y analíticas que no solo serán fundamentales en mi desarrollo profesional, sino también útiles para resolver problemas en distintos ámbitos de mi vida.</p>
+            <p>Lo que más me motiva es mi pasión por la tecnología, la innovación y la posibilidad de generar soluciones que optimicen procesos, mejoren la comunicación y potencien la toma de decisiones en las organizaciones. Al tener la oportunidad de formarme en esta disciplina, quiero aprovecharla al máximo y asumir el desafío, sabiendo que esta carrera me permitirá crecer, aportar valor y contribuir al desarrollo de la sociedad desde el ámbito de los sistemas de información.</p>
+        </section>
+    </main>
+    <footer>
+        <p>Fuente: <a href="https://www.frsf.utn.edu.ar/" target="_blank">UTN Santa Fe</a> | &copy; 2025</p>
+    </footer>
+    <script>
+    // Modo claro/nocturno
+    const btn = document.getElementById('modo-btn');
+    btn.addEventListener('click', () => {
+        document.body.classList.toggle('dark');
+        btn.textContent = document.body.classList.contains('dark') ? 'Modo claro' : 'Modo nocturno';
+    });
+    // Animación scroll reveal para secciones
+    function revealSectionsOnScroll() {
+        const sections = document.querySelectorAll('.seccion');
+        const triggerBottom = window.innerHeight * 0.85;
+        sections.forEach(section => {
+            const sectionTop = section.getBoundingClientRect().top;
+            if(sectionTop < triggerBottom) {
+                section.classList.add('visible');
+            }
+        });
+    }
+    window.addEventListener('scroll', revealSectionsOnScroll);
+    window.addEventListener('DOMContentLoaded', revealSectionsOnScroll);
+
+    // Animación ocultar índice al hacer scroll hacia abajo
+    let lastScroll = 0;
+    const nav = document.getElementById('main-nav');
+    window.addEventListener('scroll', () => {
+        const currentScroll = window.scrollY;
+        if (currentScroll > lastScroll && currentScroll > 80) {
+            nav.classList.add('nav-hide');
+        } else {
+            nav.classList.remove('nav-hide');
+        }
+        lastScroll = currentScroll;
+    });
+    // Scroll suave para los enlaces del índice
+    document.querySelectorAll('.indice a').forEach(link => {
+        link.addEventListener('click', function(e) {
+            const targetId = this.getAttribute('href').replace('#','');
+            const target = document.getElementById(targetId);
+            if(target) {
+                e.preventDefault();
+                window.scrollTo({
+                    top: target.offsetTop - 60,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    });
+    </script>
+</body>
+</html>
